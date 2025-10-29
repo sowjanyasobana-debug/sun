@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUN AND MOON</title>
+    <style>
+        body{
+            height:100vh;width: 100px;height: 100px;
+            background-size:cover;
+        }
+        .sow{
+             display:flex;justify-content:auto;align-items:center;padding:300px;
+            }
+            img{
+               width: 150px;height: 150px;border-radius: 50px;margin-right: 500px;
+            }
+            img.hover{
+                transform: scale(1.1);
+            }
+            body.days{
+                background-image: url('sun1.jpeg');
+                }
+             body.night{
+                 background-image: url('moon1..jpeg');
+            }
+            .sree{
+                margin:20px;border-radius: 50px;width: 150px;
+            }
+            #sun{
+                opacity: 1;
+            }
+             #moon{
+                opacity: 0;
+            }
+            body.night #sun{
+                opacity: 0;
+            }
+            body.night #moon{
+                opacity: 1;
+            }
+    </style>
+</head>
+<body class="days">
+    <div class="sow">
+        <div class="siri">
+            <img id="sun" src="sun.png">
+             <img id="moon" src="moon.png">
+ </div>
+ <div>
+    <button id="day" class="sree">DAY MODE</button>
+     <button id="night" class="sree">NIGHT MODE</button>
+ </div>
+    </div>
+     
+     <script>
+        const body=document.body;
+        const day=document.getElementById("day");
+        const night=document.getElementById("night");
+
+        day.addEventListener('click',() =>{
+            body.classList.add('day');
+             body.classList.remove('night');
+        });
+
+         night.addEventListener('click',() =>{
+            body.classList.add('night');
+             body.classList.remove('day');
+        });
+        
+     </script>
+</body>
+</html>
